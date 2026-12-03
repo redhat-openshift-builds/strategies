@@ -15,7 +15,7 @@ spec:
       overridable: true
   steps:
     - name: s2i-generate
-      image: registry.redhat.io/source-to-image/source-to-image-rhel9@sha256:798e0e860df8e3ca1ff5f8aa796940d6dbd4b739ccfc35c6f4c9bc046d5f0c12
+      image: registry.redhat.io/source-to-image/source-to-image-rhel9@sha256:6ab19a75472b27d29d61554fcee42e0ab576e8e1b216a4af6d4807ccaef809d8
       workingDir: $(params.shp-source-root)
       command:
         - /bin/bash
@@ -66,7 +66,7 @@ spec:
         - name: etc-pki-entitlement
           mountPath: /etc/pki/entitlement
     - name: buildah
-      image: registry.redhat.io/ubi10/buildah@sha256:48c76ef9635739ad0c33645c2885ab6aa3036dca5883f475b820ac456d6817b6
+      image: registry.redhat.io/ubi9/buildah@sha256:145738f702164cf0c0eeab58fc12b34782ac43c3ec9a025dcce08e74f147eda3
       workingDir: /s2i
       securityContext:
         capabilities:
